@@ -146,3 +146,5 @@ th { background: var(--accent-soft); }
 .mail strong { font-size: 18px; line-height: 1.25; }
 .mail span:not(.tag):not(.more) { color: var(--muted); font-size: 14px; }
 .mail .more { font-weight: 600; color: var(--accent); margin-top: auto; }
+.post.ig iframe { height: 760px; }
+.post.yt iframe { height: auto; aspect-ratio: 16 / 9; }
