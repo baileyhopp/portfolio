@@ -32,9 +32,30 @@
   </ul>
 
   <h2>Examples</h2>
-  <div class="notice">Dining Passport and social content examples are coming soon.</div>
+  <h3>Influencer partnerships for the Dining Passport</h3>
+  <p>Local creator posts from the August Dining Passport campaign, which I researched, organized, and ran. Use the arrows to scroll.</p>
+  <div class="posts-nav"><button type="button" data-d="prev" aria-label="Previous post">&larr;</button><button type="button" data-d="next" aria-label="Next post">&rarr;</button></div>
+  <div class="posts">
+    <div class="post ig">
+      <iframe src="https://www.instagram.com/p/CwG1M9TtT81/embed/captioned/" loading="lazy" title="Instagram post: Creator Dining Passport visit" allowfullscreen></iframe>
+      <div class="cap">Creator post exploring Lake Oswego spots with the Dining Passport, noting 70+ participating local businesses and community gift card rewards.</div>
+      <a class="full" href="https://www.instagram.com/p/CwG1M9TtT81/">View full post &#8599;</a>
+    </div>
+    <div class="post ig">
+      <iframe src="https://www.instagram.com/p/CwN09dHsUrk/embed/captioned/" loading="lazy" title="Instagram post: Hop N Cork creator reel" allowfullscreen></iframe>
+      <div class="cap">Creator reel featuring Hop N Cork and the Dining Passport&rsquo;s gift card rewards across West Linn and Lake Oswego.</div>
+      <a class="full" href="https://www.instagram.com/p/CwN09dHsUrk/">View full post &#8599;</a>
+    </div>
+    <div class="post ig">
+      <iframe src="https://www.instagram.com/p/CwDo9ssM3l_/embed/captioned/" loading="lazy" title="Instagram post: Creator Dining Passport campaign post" allowfullscreen></iframe>
+      <div class="cap">Sponsored creator post on visiting local West Linn and Lake Oswego businesses with the Dining Passport.</div>
+      <a class="full" href="https://www.instagram.com/p/CwDo9ssM3l_/">View full post &#8599;</a>
+    </div>
+  </div>
+  <p><a href="social-posts.html">See more Wander Willamette posts, including Instagram and Facebook, on the Live post examples page &rarr;</a></p>
 </article>
 </main>
 <footer><div class="wrap">&copy; 2026 Bailey Hopp</div></footer>
+<script>document.querySelectorAll(".posts-nav").forEach(function(n){var t=n.nextElementSibling;n.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;t.scrollBy({left:(b.dataset.d==="next"?1:-1)*(t.firstElementChild.offsetWidth+18),behavior:"smooth"});});});</script>
 </body>
 </html>
