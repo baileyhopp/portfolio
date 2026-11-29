@@ -11,19 +11,31 @@
 <main class="wrap">
 <article>
   <a class="back" href="../index.html#work">&larr; Back to work</a>
-  <div><span class="tag">Coming soon</span></div>
+  <div><span class="tag">LinkedIn &middot; CBT Nuggets</span></div>
   <h1>Live post examples</h1>
-  <div class="meta">Placeholder page</div>
+  <div class="meta">Live posts, with more platforms and roles being added</div>
 
-  <div class="notice">Real examples are being gathered. Each card below marks a spot that will hold a live post, video, or thread.</div>
+  <p>A first set of live LinkedIn posts from my work at CBT Nuggets. Use the arrows to scroll through them.</p>
+  <div class="posts-nav"><button type="button" data-d="prev" aria-label="Previous post">&larr;</button><button type="button" data-d="next" aria-label="Next post">&rarr;</button></div>
+  <div class="posts">
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7499134485142298624" loading="lazy" title="LinkedIn post: TCP and UDP explainer video" allowfullscreen></iframe>
+      <div class="cap">Video explainer in a meme-style format for IT learners. 422 reactions and 32 comments.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7499134485142298624">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7521982911877664768" loading="lazy" title="LinkedIn post: Keith Barker CCNA tips" allowfullscreen></iframe>
+      <div class="cap">Trainer spotlight: Keith Barker shares CCNA study tips, tied to the CCNA v2.0 training launch.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7521982911877664768">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7427034467493433344" loading="lazy" title="LinkedIn post: Meeting a learner at Cisco Live EMEA" allowfullscreen></iframe>
+      <div class="cap">Community moment from Cisco Live EMEA: meeting a long-time learner in person and sharing their story.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:share:7427034467493433344">View full post &#8599;</a>
+    </div>
+  </div>
 
-  <div class="social"><span class="tag">LinkedIn &middot; Organic post</span>Example coming soon.
-
-Brand, date, and results will go here.</div>
-
-  <div class="social"><span class="tag">LinkedIn &middot; Paid campaign</span>Example coming soon.
-
-Brand, date, and results will go here.</div>
+  <div class="notice">More examples from other roles and platforms are on the way. The cards below mark the spots where they will go.</div>
 
   <div class="social"><span class="tag">YouTube &middot; Learner story video</span>Example coming soon.
 
@@ -43,5 +55,6 @@ Brand, date, and results will go here.</div>
 </article>
 </main>
 <footer><div class="wrap">&copy; 2026 Bailey Hopp</div></footer>
+<script>document.querySelectorAll(".posts-nav").forEach(function(n){var t=n.nextElementSibling;n.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;t.scrollBy({left:(b.dataset.d==="next"?1:-1)*(t.firstElementChild.offsetWidth+18),behavior:"smooth"});});});</script>
 </body>
 </html>
