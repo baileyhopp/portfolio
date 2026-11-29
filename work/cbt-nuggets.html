@@ -38,9 +38,53 @@
   </ul>
 
   <h2>Examples</h2>
-  <div class="notice">Live post and campaign examples from this role are coming soon.</div>
+  <p>A selection of live LinkedIn posts from the CBT Nuggets company page. Use the arrows to scroll through them.</p>
+  <div class="posts-nav"><button type="button" data-d="prev" aria-label="Previous post">&larr;</button><button type="button" data-d="next" aria-label="Next post">&rarr;</button></div>
+  <div class="posts">
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7499134485142298624" loading="lazy" title="LinkedIn post: TCP and UDP explainer video" allowfullscreen></iframe>
+      <div class="cap">Video explainer in a meme-style format for IT learners. 422 reactions and 32 comments.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7499134485142298624">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7521982911877664768" loading="lazy" title="LinkedIn post: Keith Barker CCNA tips" allowfullscreen></iframe>
+      <div class="cap">Trainer spotlight: Keith Barker shares CCNA study tips, tied to the CCNA v2.0 training launch.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7521982911877664768">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7427034467493433344" loading="lazy" title="LinkedIn post: Meeting a learner at Cisco Live EMEA" allowfullscreen></iframe>
+      <div class="cap">Community moment from Cisco Live EMEA: meeting a long-time learner in person and sharing their story.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:share:7427034467493433344">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7426709482535272448" loading="lazy" title="LinkedIn post: Trainer meet and greet at Cisco Live EMEA" allowfullscreen></iframe>
+      <div class="cap">Event promotion for the CBT Nuggets trainer meet and greet at Cisco Live EMEA.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:share:7426709482535272448">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7432140233111977985" loading="lazy" title="LinkedIn post: Fortinet NSE 7 VPN explainer" allowfullscreen></iframe>
+      <div class="cap">Trainer-led VPN explainer promoting the Fortinet NSE 7 training.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7432140233111977985">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7448057164025270272" loading="lazy" title="LinkedIn post: CCNP Enterprise ENCOR launch" allowfullscreen></iframe>
+      <div class="cap">Training launch post for CCNP Enterprise ENCOR 350-401 v1.2, with labs and a practice exam.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:share:7448057164025270272">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7483572667024056320" loading="lazy" title="LinkedIn post: VMware vSphere Foundation Administrator launch" allowfullscreen></iframe>
+      <div class="cap">Launch post for the VMware vSphere Foundation Administrator (2V0-16.25) training.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:share:7483572667024056320">View full post &#8599;</a>
+    </div>
+    <div class="post">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7411468886799351810" loading="lazy" title="LinkedIn post: Network simulators for Cisco exams" allowfullscreen></iframe>
+      <div class="cap">Blog content promotion: a comparison of network simulators for Cisco exam prep.</div>
+      <a class="full" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7411468886799351810">View full post &#8599;</a>
+    </div>
+  </div>
 </article>
 </main>
 <footer><div class="wrap">&copy; 2026 Bailey Hopp</div></footer>
+<script>document.querySelectorAll(".posts-nav").forEach(function(n){var t=n.nextElementSibling;n.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;t.scrollBy({left:(b.dataset.d==="next"?1:-1)*(t.firstElementChild.offsetWidth+18),behavior:"smooth"});});});</script>
 </body>
 </html>
