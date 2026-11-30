@@ -189,3 +189,4 @@ th { background: var(--accent-soft); }
 .thread .tag { text-transform: none; letter-spacing: .04em; }
 .thread img { display: block; width: 100%; max-width: 780px; height: auto; border: 1px solid var(--line); border-radius: 10px; margin-top: 14px; }
 .t7 { background: linear-gradient(135deg, #ff4500, #ff9a3d); color: #1a0b2e; }
+.t7::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 90%22%3E%3Cpath fill=%22%23fff%22 d=%22M14 0h60a14 14 0 0114 14v26a14 14 0 01-14 14H44L24 70V54h-10A14 14 0 010 40V14A14 14 0 0114 0z%22/%3E%3Cpath fill=%22%23fff%22 fill-opacity=%22.55%22 d=%22M96 24h10a14 14 0 0114 14v22a14 14 0 01-14 14h-4v14L82 74H58a14 14 0 01-12-7h28a20 20 0 0020-20V24z%22/%3E%3C/svg%3E"); }
