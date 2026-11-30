@@ -97,17 +97,17 @@
   <div class="posts-nav"><button type="button" data-d="prev" aria-label="Previous post">&larr;</button><button type="button" data-d="next" aria-label="Next post">&rarr;</button></div>
   <div class="posts">
     <div class="post fb">
-      <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fdoughp%2Fposts%2Fpfbid0GH2ZWribZsFPZrZMMcwjrc5FQxi1LZzXX4AuAnr2vsenJzpGG31oNhKGh55DD2APl&amp;show_text=true&amp;width=480" loading="lazy" title="Facebook post: October seasonal pack" allowfullscreen></iframe>
+      <iframe style="height:670px" src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fdoughp%2Fposts%2Fpfbid0GH2ZWribZsFPZrZMMcwjrc5FQxi1LZzXX4AuAnr2vsenJzpGG31oNhKGh55DD2APl&amp;show_text=true&amp;width=480" loading="lazy" title="Facebook post: October seasonal pack" allowfullscreen></iframe>
       <div class="cap">Announcement of the October Seasonal Pack flavors, from O.F.F. (Obligatory Fall Flavor) to P.B. Brownie Remix (October 2020).</div>
       <a class="full" href="https://www.facebook.com/doughp/posts/pfbid0GH2ZWribZsFPZrZMMcwjrc5FQxi1LZzXX4AuAnr2vsenJzpGG31oNhKGh55DD2APl">View full post &#8599;</a>
     </div>
     <div class="post fb">
-      <iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D3498197336946076%26set%3Da.583125657330369&amp;show_text=true&amp;width=480" loading="lazy" title="Facebook post: Cookie Monsta Cheesecake" allowfullscreen></iframe>
+      <iframe style="height:740px" src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto%2F%3Ffbid%3D3498197336946076%26set%3Da.583125657330369&amp;show_text=true&amp;width=480" loading="lazy" title="Facebook post: Cookie Monsta Cheesecake" allowfullscreen></iframe>
       <div class="cap">Halloween recipe post for a Cookie Monsta Cheesecake, pointing followers to the full recipe on the blog (October 2020).</div>
       <a class="full" href="https://www.facebook.com/photo/?fbid=3498197336946076&amp;set=a.583125657330369">View full post &#8599;</a>
     </div>
     <div class="post fb">
-      <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F3358115307746441%2F&amp;show_text=true&amp;width=480" loading="lazy" title="Facebook post: You asked, we delivered" allowfullscreen></iframe>
+      <iframe style="height:650px" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F3358115307746441%2F&amp;show_text=true&amp;width=480" loading="lazy" title="Facebook post: You asked, we delivered" allowfullscreen></iframe>
       <div class="cap">Video post answering questions from the Doughp community, titled &ldquo;You asked, we delivered!&rdquo;</div>
       <a class="full" href="https://www.facebook.com/reel/3358115307746441/">View full post &#8599;</a>
     </div>
@@ -117,5 +117,6 @@
 </main>
 <footer><div class="wrap">&copy; 2026 Bailey Hopp</div></footer>
 <script>document.querySelectorAll(".posts-nav").forEach(function(n){var t=n.nextElementSibling;n.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;t.scrollBy({left:(b.dataset.d==="next"?1:-1)*(t.firstElementChild.offsetWidth+18),behavior:"smooth"});});});</script>
+<script>window.addEventListener("message",function(e){if(!/instagram\.com$/.test(e.origin))return;var d=e.data;try{if(typeof d==="string")d=JSON.parse(d)}catch(x){return}if(d&&d.type==="MEASURE"&&d.details&&d.details.height){document.querySelectorAll(".post.ig iframe").forEach(function(f){if(f.contentWindow===e.source)f.style.height=d.details.height+"px"})}});</script>
 </body>
 </html>
