@@ -178,3 +178,14 @@ th { background: var(--accent-soft); }
 /* Brand labels on example cards */
 .post .brand { display: inline-block; margin: 12px 4px 0; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font: 700 11px/1.5 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
 .post .brand + .cap { margin-top: 8px; }
+.how { margin: 8px 0 16px 20px; padding: 0; }
+.how li { margin: 8px 0; line-height: 1.55; }
+.note { font-size: 14px; color: var(--muted, inherit); opacity: .85; }
+.thread { border: 1px solid var(--line); background: var(--surface); border-radius: 16px; padding: 22px; margin: 22px 0; }
+.thread h3 { margin: 8px 0 12px; }
+.thread dl { margin: 0 0 14px; }
+.thread dt { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-top: 12px; }
+.thread dd { margin: 4px 0 0; line-height: 1.55; font-family: var(--serif); font-size: 18px; }
+.thread .tag { text-transform: none; letter-spacing: .04em; }
+.thread img { display: block; width: 100%; max-width: 780px; height: auto; border: 1px solid var(--line); border-radius: 10px; margin-top: 14px; }
+.t7 { background: linear-gradient(135deg, #ff4500, #ff9a3d); color: #1a0b2e; }
