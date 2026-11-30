@@ -183,9 +183,7 @@ th { background: var(--accent-soft); }
 .note { font-size: 14px; color: var(--muted, inherit); opacity: .85; }
 .thread { border: 1px solid var(--line); background: var(--surface); border-radius: 16px; padding: 22px; margin: 22px 0; }
 .thread h3 { margin: 8px 0 12px; }
-.thread dl { margin: 0 0 14px; }
-.thread dt { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-top: 12px; }
-.thread dd { margin: 4px 0 0; line-height: 1.55; font-family: var(--serif); font-size: 18px; }
+.thread .fact { margin: 0 0 10px; line-height: 1.55; }
 .thread .tag { text-transform: none; letter-spacing: .04em; }
 .thread img { display: block; width: 100%; max-width: 780px; height: auto; border: 1px solid var(--line); border-radius: 10px; margin-top: 14px; }
 .t7 { background: linear-gradient(135deg, #ff4500, #ff9a3d); color: #1a0b2e; }
